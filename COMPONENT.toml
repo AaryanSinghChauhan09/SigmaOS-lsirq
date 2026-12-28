@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-lsirq"
+version = "0.1.0"
+description = "Display kernel interrupt information from /proc/interrupts and /proc/softirqs (util-linux lsirq port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsirq"
+
+[contract]
+provides = ["lsirq"]
+depends_on = []
+
+[maturity]
+status = "implemented"
