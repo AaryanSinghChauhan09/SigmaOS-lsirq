@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-lsirq
+# SigmaOS-lsirq
 
 Display kernel interrupt information — a faithful Rust port of
 util-linux `lsirq(8)` (v2.41.3).
