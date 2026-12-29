@@ -1,4 +1,4 @@
-# AGENTS.md — lsirq
+# AGENTS.md — SigmaOS-lsirq
 
 ## Build & Test
 
