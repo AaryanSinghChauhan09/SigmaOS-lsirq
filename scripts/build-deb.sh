@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: lsirq(8)-compatible kernel interrupt information display (util-linux port)
- lsirq(8)-compatible kernel interrupt information display (util-linux port)
+ SigmaOS component: lsirq(8)-compatible kernel interrupt information display (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
