@@ -1,6 +1,7 @@
 ## SigmaOS-lsirq
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-lsirq — Development Plan
 - [lsirq_Wiki](lsirq_Wiki.md) — SigmaOS-lsirq Component Wiki
 
 ## Fleet
